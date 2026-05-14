@@ -1,0 +1,5 @@
+*.bin filter=lfs diff=lfs merge=lfs -text
+relaychain/mongodb/bin/* filter=lfs diff=lfs merge=lfs -text
+relaychain/mongodb-linux-x86_64-*/bin/* filter=lfs diff=lfs merge=lfs -text
+relaychain/mongodb/data/journal/* filter=lfs diff=lfs merge=lfs -text
+relaychain/mongodb_data/journal/* filter=lfs diff=lfs merge=lfs -text
