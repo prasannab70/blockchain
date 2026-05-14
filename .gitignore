@@ -1,0 +1,6 @@
+relaychain/mongodb/
+relaychain/mongodb_data/
+relaychain/mongodb-linux-x86_64-*/
+*.log
+journal/
+WiredTiger*
